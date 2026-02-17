@@ -1,0 +1,12 @@
+# Ignore huge video files
+*.mp4
+*.mov
+*.avi
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore temp files
+temp/
+.streamlit/secrets.toml

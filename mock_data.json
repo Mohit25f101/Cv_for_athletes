@@ -1,0 +1,23 @@
+{
+  "match_summary": {
+    "total_distance": "112.5 km",
+    "avg_speed": "6.8 km/h",
+    "possession": "58%"
+  },
+  "momentum_data": [
+    {"minute": 10, "value": 40},
+    {"minute": 20, "value": 55},
+    {"minute": 30, "value": 35},
+    {"minute": 40, "value": 70},
+    {"minute": 50, "value": 65},
+    {"minute": 60, "value": 85},
+    {"minute": 70, "value": 80},
+    {"minute": 80, "value": 90},
+    {"minute": 90, "value": 95}
+  ],
+  "players": {
+    "Ronaldo": {"speed": 32.5, "fatigue": 15, "distance": 10.2},
+    "Messi": {"speed": 29.1, "fatigue": 8, "distance": 9.8},
+    "Mbappe": {"speed": 36.4, "fatigue": 22, "distance": 11.1}
+  }
+}
